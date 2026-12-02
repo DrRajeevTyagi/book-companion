@@ -139,7 +139,7 @@ Ask me up to five questions first (how often, how many users, must it be identic
 
 My role is: [e.g., School Vice-Principal]
 
-My one-page design is in the file my_task.md in this folder. Read it first. It answers four questions: What starts it? How does it think? What does it use? Where does its work go?
+My one-page design is in the file my_task.md in this folder. Read it first. It answers four questions: What starts it? What rules does it follow? What does it connect to and use? Where do the results go?
 
 Do not write any code, and do not write the specification yet.
 
@@ -298,7 +298,7 @@ Tell me, in plain steps, how to switch it on and how to switch it off. Do not us
 - **Starts when:** [e.g., The vice-principal pastes the paper and presses &quot;Check paper&quot; / A form arrives / Every weekday at 4:30 pm]
 - **First version:** [e.g., pasted text only; uploading a file comes later]
 
-### 2. HOW DOES IT THINK? (the Brain)
+### 2. WHAT RULES DOES IT FOLLOW? (the Brain)
 - **Identity and limits:** [e.g., You help a vice-principal check a draft question paper. You advise; she decides. Use only what is pasted.]
 - **The standard:** [The document pasted in each time, e.g., the syllabus outcomes]
 - **The rubric (IF/THEN rules, a colour for each):**
@@ -308,13 +308,13 @@ Tell me, in plain steps, how to switch it on and how to switch it off. Do not us
 - **When unsure:** Write `[MISSING IN SOURCE]` and say what is missing. Never fill a gap with a guess.
 - **The output:** [e.g., a table: Question | Issue found | Rule applied | Severity | Suggested fix. No greetings.]
 
-### 3. WHAT DOES IT USE? (the Toolkit)
+### 3. WHAT DOES IT CONNECT TO AND USE? (the Toolkit)
 - **Eyes (what comes in):** [e.g., pasted text first; a PDF or Word file in a later version]
 - **Hands (what it prepares):** [e.g., a PDF report. Anything that sends, pays, deletes or changes a record waits for a person&#x27;s approval.]
 - **Approved research:** [None / only these sources, e.g., your board&#x27;s circular pages]
 - **Calculator:** [e.g., code that adds the marks]
 
-### 4. WHERE DOES ITS WORK GO? (the Destination)
+### 4. WHERE DO THE RESULTS GO? (the Destination)
 - **Where:** [One or more: a file / a screen to explore / a person&#x27;s approval]
 - **Checkpoint:** [e.g., Yes: the vice-principal reads the report and sends it herself]
 
@@ -372,7 +372,7 @@ Tell me, in plain steps, how to switch it on and how to switch it off. Do not us
   3. The user clicks **&quot;Check paper&quot;**.
 - **First version:** pasted text only; uploading a file comes later.
 
-### 2. HOW DOES IT THINK? (the Brain)
+### 2. WHAT RULES DOES IT FOLLOW? (the Brain)
 - **Identity and limits:** A careful assistant that checks a paper against the rules below and the outcomes the user pasted. It uses nothing from outside them. It advises; the reviewer decides.
 - **The standard:** the syllabus learning outcomes, pasted in each time.
 - **Done by CODE, not by the AI:**
@@ -393,13 +393,13 @@ Tell me, in plain steps, how to switch it on and how to switch it off. Do not us
   4. Next step: 1 sentence for the reviewer.
 - **Consistency:** Ask the builder for the most consistent settings the model allows. Do not rely on any single setting; test with `RUNS=3` (Chapter 16).
 
-### 3. WHAT DOES IT USE? (the Toolkit)
+### 3. WHAT DOES IT CONNECT TO AND USE? (the Toolkit)
 - **Eyes (what comes in):** Pasted plain text (limit about 150,000 characters). Reading files comes in a later version.
 - **Hands (what it prepares):** A &quot;Copy comments for the teacher&quot; button and a printable PDF report. Nothing is emailed or sent by the tool.
 - **Approved research:** None. It uses only what is pasted.
 - **Calculator:** Exact arithmetic in code for the marks total, with the list of marks it read shown beside the total. The AI does not add marks.
 
-### 4. WHERE DOES ITS WORK GO? (the Destination)
+### 4. WHERE DO THE RESULTS GO? (the Destination)
 - **Where:** A screen and a file. The screen shows the results with colour-coded severity badges (RED, YELLOW, GREEN), a filter (All | Red only | Green) and a clear error message on failure. The file is a one-click &quot;Download report (PDF)&quot; (the browser&#x27;s print to PDF is acceptable).
 - **Checkpoint:** Yes. An editable &quot;Reviewer notes&quot; box; the notes are added to the exported report. **Nothing is emailed or sent by the tool.** The reviewer edits the comments and sends them herself.
 
@@ -693,14 +693,14 @@ Ask me before enabling any service that costs money.
 <p>Checked in November 2026. For example, CBSE's circular Acad-15/2026 of 1 April 2026 launched a curriculum framework on computational thinking and AI for Classes III to VIII. As far as I could read, that circular does not itself set rules on how students or teachers may use generative AI tools. About the National Medical Commission I found a caution: in January 2026 its chairperson, in an interview, warned doctors against over-dependence on AI and said that it must not replace them. In October 2026 its Ethics Board also issued guidelines on ethical advertising that restrict the use of AI in promoting a doctor or hospital; check their current text. Doctors also remain subject to existing professional conduct regulations and, where relevant, the Telemedicine Practice Guidelines. I found no binding rule specific to doctors' use of generative AI, so ask your hospital and your state medical council. Whatever binds you, find its current text and keep a copy with its date.</p>
 <h3>A second Watchdog for a school (Chapter 10)</h3>
 <p>This is a design on paper, built around real work in my own school, like the circular watcher in Chapter 10. <em>(All examples use dummy data, and the thresholds are illustrations. The people responsible in your school set the real ones.)</em></p>
-<h4>A well-being Watchdog for pastoral care (Chapter 10)</h4>
-<p>In my school, the well-being of pupils has a department of its own, called pastoral care, headed by a Vice Principal (Pastoral Care). Not every school has such a department, but every school has someone who looks after pupils' well-being. Here is how a Watchdog could help that person notice a pupil sooner.</p>
+<h4>A wellbeing Watchdog for pastoral care (Chapter 10)</h4>
+<p>In my school, the wellbeing of pupils has a department of its own, called pastoral care, headed by a Vice-Principal (Pastoral Care). Not every school has such a department, but every school has someone who looks after pupils' wellbeing. Here is how a Watchdog could help that person notice a pupil sooner.</p>
 <ul>
 <li><strong>What it reads:</strong> Each morning, the attendance sheet and any short notes that teachers have written about pupils in the last two weeks. <em>(While you learn, use dummy data only. Real attendance records and notes about children wait until Appendix E is complete and your school has agreed to their use.)</em></li>
 <li><strong>What code does:</strong> It counts each pupil's absences over the last two weeks and compares the count with <strong>[YOUR SCHOOL'S POLICY LIMITS]</strong>.</li>
-<li><strong>What the AI does:</strong> It finds passages in the teachers' notes that may matter for a well-being review, and quotes the exact words. It does not decide whether a pupil has a problem, and it makes no diagnosis.</li>
+<li><strong>What the AI does:</strong> It finds passages in the teachers' notes that may matter for a wellbeing review, and quotes the exact words. It does not decide whether a pupil has a problem, and it makes no diagnosis.</li>
 <li><strong>When it stays quiet:</strong> If no limit is crossed and the required data is present, it records that no pupil was flagged. Missing or incomplete data is recorded separately and is never treated as a sign that all is well.</li>
-<li><strong>Who is told:</strong> The Vice Principal (Pastoral Care), or the person the department names, receives one short morning list of the flagged pupils only. Each entry carries the code's numbers and the AI's quoted words. The department decides whether any follow-up is needed, and what it should be. <strong>The Watchdog does not message parents or pupils.</strong></li>
+<li><strong>Who is told:</strong> The Vice-Principal (Pastoral Care), or the person the department names, receives one short morning list of the flagged pupils only. Each entry carries the code's numbers and the AI's quoted words. The department decides whether any follow-up is needed, and what it should be. <strong>The Watchdog does not message parents or pupils.</strong></li>
 </ul>
 <p><strong>How it could be built.</strong> The count of absences is a formula in the attendance sheet itself, written by an AI assistant from your rule and checked by you on a few rows. The morning list is a chat assistant's scheduled task. Each morning, it reads the count column and the teachers' notes, picks out the pupils whose count crosses the limit or whose notes contain words that may matter, and writes a short list into a separate sheet that only the pastoral care department can open. It is told to take every number from the formula column, never to work one out by itself, and to quote the notes word for word. Like every design in this chapter, it is tried on dummy data first, against an answer key the department writes.</p>
 <blockquote>
@@ -721,8 +721,9 @@ Ask me before enabling any service that costs money.
 <hr />
 <h3>The four design questions (Chapter 12)</h3>
 <div class="p"><pre>[ TRIGGER ] ─▶ [ BRAIN ] ─▶ [ TOOLKIT ] ─▶ [ DESTINATION ]
-What starts    How does     What does     Where does
-it?            it think?    it use?       its work go?
+What starts    What rules   What does it  Where do the
+it?            does it      connect to    results go?
+               follow?      and use?
 </pre></div>
 <table>
 <thead>
@@ -737,15 +738,15 @@ it?            it think?    it use?       its work go?
 <td style="text-align: left;"><strong>On-demand:</strong> you press a button. <strong>Event-driven:</strong> something arriving starts it, such as a form or an email. <strong>Clockwork:</strong> the clock starts it, such as every weekday at 4:30 pm.</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>2. The Brain:</strong> <em>How does it think?</em></td>
+<td style="text-align: left;"><strong>2. The Brain:</strong> <em>What rules does it follow?</em></td>
 <td style="text-align: left;"><strong>Identity and limits:</strong> its job, what it must not do, and <code>[MISSING IN SOURCE]</code> when unsure. <strong>Standards:</strong> the document you paste in each time. <strong>Rubric:</strong> your IF/THEN rules, each RED, YELLOW or GREEN. <strong>Output:</strong> the exact shape of the answer, with no greetings.</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>3. The Toolkit:</strong> <em>What does it use?</em></td>
+<td style="text-align: left;"><strong>3. The Toolkit:</strong> <em>What does it connect to and use?</em></td>
 <td style="text-align: left;"><strong>Eyes:</strong> what comes in (pasted text first, files later). <strong>Hands:</strong> what it prepares, such as a report or a draft; anything that sends, pays or deletes waits for a person. <strong>Approved research:</strong> only sources you trust, such as your board's circulars page. <strong>Calculator:</strong> code for exact sums, counts and dates.</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>4. The Destination:</strong> <em>Where does its work go?</em></td>
+<td style="text-align: left;"><strong>4. The Destination:</strong> <em>Where do the results go?</em></td>
 <td style="text-align: left;"><strong>A file:</strong> a report or a clean spreadsheet. <strong>A screen to explore:</strong> a colour-coded table. <strong>A person's approval:</strong> a checkpoint before anything leaves.</td>
 </tr>
 </tbody>
